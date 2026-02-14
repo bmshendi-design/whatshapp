@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Redirect</title>
+<script>
+const waNumber = "6285269154834";
+const waText = "Halo, saya mau order";
+const shopeeUrl = "https://s.shopee.co.id/7VAwZsoh1k";
+
+window.onload = function() {
+  const waLink = "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(waText);
+  window.location.href = waLink;
+
+  setTimeout(function(){
+    window.location.href = shopeeUrl;
+  }, 3000);
+}
+</script>
+</head>
+<body>
+Menghubungkan...
+</body>
+</html>
